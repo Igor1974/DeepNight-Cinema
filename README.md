@@ -2,12 +2,12 @@
   <img src="assets/logo.jpg" alt="DeepNight Cinema Logo" width="300" />
 </p>
 
-<h1 align="center">🎬 DEEPNIGHT CINEMA v1.4.0</h1>
+<h1 align="center">🎬 DEEPNIGHT CINEMA v1.5.0</h1>
 <p align="center"><b>Универсальный самодостаточный онлайн-кинотеатр для любых Android-устройств: телевизоров, ТВ-приставок, смартфонов и планшетов</b></p>
 
 <p align="center">
   <a href="https://github.com/Igor1974/DeepNight-Cinema"><img src="https://img.shields.io/badge/Devices-TV%20%E2%80%A2%20TV%20Box%20%E2%80%A2%20Phone%20%E2%80%A2%20Tablet-00E5FF?style=for-the-badge&logo=android" alt="All Android Devices" /></a>
-  <a href="https://github.com/Igor1974/DeepNight-Cinema/releases"><img src="https://img.shields.io/badge/Version-1.4.0-10B981?style=for-the-badge" alt="Version 1.4.0" /></a>
+  <a href="https://github.com/Igor1974/DeepNight-Cinema/releases"><img src="https://img.shields.io/badge/Version-1.5.0-10B981?style=for-the-badge" alt="Version 1.5.0" /></a>
   <a href="https://github.com/Igor1974/DeepNight-Cinema/releases"><img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-3B82F6?style=for-the-badge" alt="Android 8.0+" /></a>
   <a href="https://github.com/Igor1974/DeepNight-Cinema"><img src="https://img.shields.io/badge/Setup-Zero%20Config%20%E2%80%A2%20All--in--One-A855F7?style=for-the-badge" alt="Zero Setup" /></a>
   <a href="https://github.com/Igor1974/DeepNight-Cinema"><img src="https://img.shields.io/badge/License-5%20Days%20Free%20%E2%80%A2%20499%E2%82%BD%20Forever-FFD600?style=for-the-badge" alt="License" /></a>
@@ -24,25 +24,18 @@
 
 ---
 
-## 🆕 Что нового в v1.4.0
+## 🆕 Что нового в v1.5.0
 
-### Звук и субтитры
-- Добавлен "Ночной режим" - делает тихую речь разборчивее, а громкие взрывы и спецэффекты мягче, включается прямо во время просмотра без перезапуска фильма.
-- Добавлена настройка синхронизации звука - можно точно подстроить звук под картинку (удобно для беспроводных наушников и саундбаров).
-- Добавлена настройка синхронизации субтитров прямо в плеере.
-- Улучшена передача голоса и диалогов на телефонах, планшетах, наушниках и встроенных динамиках телевизора.
-- Добавлено усиление громкости диалогов без хрипов и искажений.
+### Стабильность встроенного плеера и TorrServe
+- Устранены внезапные вылеты из приложения при открытии меню плеера и переключении настроек во время просмотра через встроенный плеер и TorrServe.
+- Повышена стабильность фоновой подсветки краев экрана ("Живая Кино-Аура") при паузе, перемотке, смене масштаба и закрытии видео.
+- Улучшена стабильность буферизации при просмотре через TorrServe - переключение звука, декодера, перемотка и закрытие фильма теперь проходят плавно и без сбоев.
 
-### Выбор источников и поиск
-- Исправлен ручной запуск из меню "Доступные источники" - выбранное видео теперь стабильно открывается даже при медленном подключении, без преждевременных обрывов.
-- Вверху списка источников теперь автоматически показываются самые быстрые и рабочие варианты.
-- Если выбранный источник не отвечает, на экране сразу появляется кнопка "Выбрать источник" для быстрого переключения в один клик.
-- Исправлен поиск фильмов и сериалов с одинаковыми названиями - приложение больше не подставляет старые или зарубежные фильмы вместо нужного российского фильма или сериала.
-- Если внешний сервер TorrServe не отвечает или не может открыть выбранный источник, автоматически включается встроенная загрузка.
-
-### Изображение и интерфейс
-- Улучшена автоматическая подстройка качества и плавности картинки под экран телевизора, приставки или телефона.
-- Исправлены отступы и рамки выделения на карточках подборок, в каталоге и в списке "Доступные источники" - подсветка фокуса больше не обрезается.
+### Навигация с пульта и карточка фильма
+- Убраны резкие прыжки экрана при переходе между кнопками на странице фильма и странице актера - постер, название и оба ряда кнопок теперь стоят ровно и не обрезаются сверху.
+- Исправлена потеря управления пультом после выхода из плеера кнопкой "Назад" - фокус сразу и надежно возвращается на кнопки карточки фильма.
+- Ускорен отклик кнопки "Назад" после закрытия плеера, а также улучшено возвращение фокуса после закрытия меню "Доступные источники" и выбора трейлера.
+- Улучшена отзывчивость фокуса при открытии и закрытии панели управления и бокового меню настроек в плеере.
 
 ---
 
@@ -112,7 +105,7 @@
 | **Минимальная ОС** | Android 8.0+ (API 26) |
 | **Архитектуры (APK)** | Раздельные компактные сборки (`arm64-v8a`, `armeabi-v7a`, `x86_64`, `x86`) + `universal` |
 | **Package ID** | `com.deepnight.cinema` |
-| **Текущая версия** | `v1.4.0` |
+| **Текущая версия** | `v1.5.0` |
 
 ---
 
@@ -128,17 +121,17 @@
 
 ---
 
-## 📥 Скачать (v1.4.0)
+## 📥 Скачать (v1.5.0)
 
-Готовые подписанные сборки доступны в разделе **[Releases](https://github.com/Igor1974/DeepNight-Cinema/releases/tag/v1.4.0)**. Выберите компактную версию под свое устройство или универсальный файл:
+Готовые подписанные сборки доступны в разделе **[Releases](https://github.com/Igor1974/DeepNight-Cinema/releases/tag/v1.5.0)**. Выберите компактную версию под свое устройство или универсальный файл:
 
 | Файл | Размер | Для каких устройств |
 | :--- | :---: | :--- |
-| ⭐ **[DeepNight_Cinema_v1.4.0_arm64-v8a.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v1.4.0/DeepNight_Cinema_v1.4.0_arm64-v8a.apk)** | ~16 МБ | **Рекомендуется** - большинство современных телевизоров, ТВ-приставок, смартфонов и планшетов (64-бит) |
-| 📺 **[DeepNight_Cinema_v1.4.0_armeabi-v7a.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v1.4.0/DeepNight_Cinema_v1.4.0_armeabi-v7a.apk)** | ~15 МБ | Более старые и бюджетные телевизоры, ТВ-приставки и смартфоны (32-бит) |
-| 🌐 **[DeepNight_Cinema_v1.4.0_universal.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v1.4.0/DeepNight_Cinema_v1.4.0_universal.apk)** | ~51 МБ | Универсальная версия - подойдет к любому Android-устройству, если вы не уверены в выборе |
-| 💻 **[DeepNight_Cinema_v1.4.0_x86_64.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v1.4.0/DeepNight_Cinema_v1.4.0_x86_64.apk)** | ~17 МБ | Устройства на x86_64 процессорах, Android x86 и эмуляторы (64-бит) |
-| 💻 **[DeepNight_Cinema_v1.4.0_x86.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v1.4.0/DeepNight_Cinema_v1.4.0_x86.apk)** | ~16 МБ | Устройства на x86 процессорах и эмуляторы (32-бит) |
+| ⭐ **[DeepNight_Cinema_v1.5.0_arm64-v8a.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v1.5.0/DeepNight_Cinema_v1.5.0_arm64-v8a.apk)** | ~16 МБ | **Рекомендуется** - большинство современных телевизоров, ТВ-приставок, смартфонов и планшетов (64-бит) |
+| 📺 **[DeepNight_Cinema_v1.5.0_armeabi-v7a.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v1.5.0/DeepNight_Cinema_v1.5.0_armeabi-v7a.apk)** | ~15 МБ | Более старые и бюджетные телевизоры, ТВ-приставки и смартфоны (32-бит) |
+| 🌐 **[DeepNight_Cinema_v1.5.0_universal.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v1.5.0/DeepNight_Cinema_v1.5.0_universal.apk)** | ~51 МБ | Универсальная версия - подойдет к любому Android-устройству, если вы не уверены в выборе |
+| 💻 **[DeepNight_Cinema_v1.5.0_x86_64.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v1.5.0/DeepNight_Cinema_v1.5.0_x86_64.apk)** | ~17 МБ | Устройства на x86_64 процессорах, Android x86 и эмуляторы (64-бит) |
+| 💻 **[DeepNight_Cinema_v1.5.0_x86.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v1.5.0/DeepNight_Cinema_v1.5.0_x86.apk)** | ~16 МБ | Устройства на x86 процессорах и эмуляторы (32-бит) |
 
 > ℹ️ *Данный репозиторий предназначен исключительно для публикации официальных релизных сборок (APK) и документации. Исходный код проекта закрыт.*
 
