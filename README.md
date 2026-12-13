@@ -2,12 +2,12 @@
   <img src="assets/logo.jpg" alt="DeepNight Cinema Logo" width="300" />
 </p>
 
-<h1 align="center">🎬 DEEPNIGHT CINEMA v2.0.0</h1>
+<h1 align="center">🎬 DEEPNIGHT CINEMA v2.0.1</h1>
 <p align="center"><b>Универсальный самодостаточный онлайн-кинотеатр для любых Android-устройств: телевизоров, ТВ-приставок, смартфонов и планшетов</b></p>
 
 <p align="center">
   <a href="https://github.com/Igor1974/DeepNight-Cinema"><img src="https://img.shields.io/badge/Devices-TV%20%E2%80%A2%20TV%20Box%20%E2%80%A2%20Phone%20%E2%80%A2%20Tablet-00E5FF?style=for-the-badge&logo=android" alt="All Android Devices" /></a>
-  <a href="https://github.com/Igor1974/DeepNight-Cinema/releases"><img src="https://img.shields.io/badge/Version-2.0.0-10B981?style=for-the-badge" alt="Version 2.0.0" /></a>
+  <a href="https://github.com/Igor1974/DeepNight-Cinema/releases"><img src="https://img.shields.io/badge/Version-2.0.1-10B981?style=for-the-badge" alt="Version 2.0.1" /></a>
   <a href="https://github.com/Igor1974/DeepNight-Cinema/releases"><img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-3B82F6?style=for-the-badge" alt="Android 8.0+" /></a>
   <a href="https://github.com/Igor1974/DeepNight-Cinema"><img src="https://img.shields.io/badge/Setup-Zero%20Config%20%E2%80%A2%20All--in--One-A855F7?style=for-the-badge" alt="Zero Setup" /></a>
   <a href="https://github.com/Igor1974/DeepNight-Cinema"><img src="https://img.shields.io/badge/License-5%20Days%20Free%20%E2%80%A2%20499%E2%82%BD%20%E2%80%A2%202%20Devices-FFD600?style=for-the-badge" alt="License" /></a>
@@ -24,24 +24,21 @@
 
 ---
 
-## 🆕 Что нового в v2.0.0 (Юбилейный релиз)
+## 🆕 Что нового в v2.0.1
 
-### ⏭ Управление автовоспроизведением следующей серии
-- В **Настройки плеера -> Удобство просмотра** и в верхнюю часть шторки **"Серии"** прямо внутри встроенного плеера добавлен переключатель **"Автовоспроизведение следующей серии"**.
-- При отключении серия спокойно доигрывает до конца и останавливается без автоматического запуска следующей (удобно для просмотра перед сном), а кнопка **"Следующая серия"** в углу экрана остаётся для ручного перехода по `OK`.
+### ✨ Прозрачное «Живое стекло» (Liquid Glass)
+- Кнопки встроенного плеера, настройки, фильтры каталога, диалоги и карточки актеров переведены на прозрачное живое стекло без серых подложек и с четкой тонкой рамкой фокуса.
+- Добавлены плавные анимации появления окон, настроек и всплывающих панелей.
 
-### 🎧 Системная поддержка кнопок гарнитур и Bluetooth-наушников
-- Встроенный плеер **DeepNight Pro** интегрирован с системной `MediaSession` (Bluetooth AVRCP и проводные гарнитуры): работают Play/Pause, кнопка гарнитуры (`HeadsetHook`), перемотка вперед/назад на 15 секунд с наглядными HUD-бейджами на экране.
-- Добавлена автопауза при отключении наушников (`AudioBecomingNoisy`) и передача названия фильма/серии в системный плеер и на подключённые устройства (часы, гарнитуры).
+### ⏭ Кнопка автоперехода серий прямо в плеере и чистый звук на титрах
+- На главную панель плеера рядом с кнопкой **"Серии"** вынесена очевидная кнопка **"Авто: Вкл / Выкл"** для мгновенного включения или отключения автовоспроизведения следующей серии в одно нажатие.
+- Исправлено заикание и повтор звуковой дорожки в конце серии при появлении карточки **"Пропустить титры"** - звук теперь идет ровно и без срывов.
+- Из интерфейса поиска убраны лишние названия источников и почищены неактуальные зеркала.
 
-### 🎁 Новые условия лицензии PRO - сразу 2 ключа за 499 ₽
-- Разовая оплата **499 руб. (навсегда, без подписок)** теперь включает сразу **2 ключа** - для двух телевизоров/приставок или для связки ТВ + смартфон/планшет.
-- Всем пользователям, которые уже покупали ключ ранее, второй ключ для второго устройства выдаётся бесплатно по запросу.
-
-### ⚡ Предыдущие улучшения (v1.9.0 / v1.8.0)
-- **Мгновенная активация PRO с телефона по Wi-Fi (QR-код)**: блок **"Ввод с телефона"** в окне активации позволяет скопировать ID и отправить ключ со смартфона на ТВ за пару секунд без ввода с пульта.
-- **Бесшовное переключение серий и нулевой рост кэша**: фоновый прогрев следующей серии, потоковая очистка уже просмотренных фрагментов видео и безопасная очистка кэша в один клик.
-- **Аппаратный ID лицензии**: переход на Widevine Hardware DRM ID (переживает сброс настроек) со 100% совместимостью со всеми ранее выданными ключами.
+### 🎁 Нововведения v2.0.0 (Юбилейный релиз)
+- **Сразу 2 ключа PRO за 499 ₽ (навсегда, без подписок)** - для двух телевизоров/приставок или для связки ТВ + смартфон/планшет. Всем ранее купившим ключ второй ключ выдаётся бесплатно по запросу.
+- **Системная поддержка кнопок гарнитур и Bluetooth-наушников** - Play/Pause, кнопка гарнитуры, перемотка ±15 сек с HUD-бейджами и автопауза при отключении наушников.
+- **Мгновенная активация PRO с телефона по Wi-Fi (QR-код)**, бесшовное переключение серий, потоковая очистка кэша и аппаратный Widevine DRM ID лицензии.
 
 ---
 
@@ -122,7 +119,7 @@
 | **Минимальная ОС** | Android 8.0+ (API 26) |
 | **Архитектуры (APK)** | Раздельные компактные сборки (`arm64-v8a`, `armeabi-v7a`, `x86_64`, `x86`) + `universal` |
 | **Package ID** | `com.deepnight.cinema` |
-| **Текущая версия** | `v2.0.0` |
+| **Текущая версия** | `v2.0.1` |
 
 ---
 
@@ -144,17 +141,17 @@
 
 ---
 
-## 📥 Скачать (v2.0.0)
+## 📥 Скачать (v2.0.1)
 
-Готовые подписанные сборки доступны в разделе **[Releases](https://github.com/Igor1974/DeepNight-Cinema/releases/tag/v2.0.0)**. Выберите компактную версию под свое устройство или универсальный файл:
+Готовые подписанные сборки доступны в разделе **[Releases](https://github.com/Igor1974/DeepNight-Cinema/releases/tag/v2.0.1)**. Выберите компактную версию под свое устройство или универсальный файл:
 
 | Файл | Размер | Для каких устройств |
 | :--- | :---: | :--- |
-| ⭐ **[DeepNight_Cinema_v2.0.0_arm64-v8a.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.0/DeepNight_Cinema_v2.0.0_arm64-v8a.apk)** | ~16 МБ | **Рекомендуется** - большинство современных телевизоров, ТВ-приставок, смартфонов и планшетов (64-бит) |
-| 📺 **[DeepNight_Cinema_v2.0.0_armeabi-v7a.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.0/DeepNight_Cinema_v2.0.0_armeabi-v7a.apk)** | ~15 МБ | Более старые и бюджетные телевизоры, ТВ-приставки и смартфоны (32-бит) |
-| 🌐 **[DeepNight_Cinema_v2.0.0_universal.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.0/DeepNight_Cinema_v2.0.0_universal.apk)** | ~52 МБ | Универсальная версия - подойдет к любому Android-устройству, если вы не уверены в выборе |
-| 💻 **[DeepNight_Cinema_v2.0.0_x86_64.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.0/DeepNight_Cinema_v2.0.0_x86_64.apk)** | ~17 МБ | Устройства на x86_64 процессорах, Android x86 и эмуляторы (64-бит) |
-| 💻 **[DeepNight_Cinema_v2.0.0_x86.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.0/DeepNight_Cinema_v2.0.0_x86.apk)** | ~17 МБ | Устройства на x86 процессорах и эмуляторы (32-бит) |
+| ⭐ **[DeepNight_Cinema_v2.0.1_arm64-v8a.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.1/DeepNight_Cinema_v2.0.1_arm64-v8a.apk)** | ~16 МБ | **Рекомендуется** - большинство современных телевизоров, ТВ-приставок, смартфонов и планшетов (64-бит) |
+| 📺 **[DeepNight_Cinema_v2.0.1_armeabi-v7a.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.1/DeepNight_Cinema_v2.0.1_armeabi-v7a.apk)** | ~15 МБ | Более старые и бюджетные телевизоры, ТВ-приставки и смартфоны (32-бит) |
+| 🌐 **[DeepNight_Cinema_v2.0.1_universal.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.1/DeepNight_Cinema_v2.0.1_universal.apk)** | ~52 МБ | Универсальная версия - подойдет к любому Android-устройству, если вы не уверены в выборе |
+| 💻 **[DeepNight_Cinema_v2.0.1_x86_64.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.1/DeepNight_Cinema_v2.0.1_x86_64.apk)** | ~17 МБ | Устройства на x86_64 процессорах, Android x86 и эмуляторы (64-бит) |
+| 💻 **[DeepNight_Cinema_v2.0.1_x86.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.1/DeepNight_Cinema_v2.0.1_x86.apk)** | ~17 МБ | Устройства на x86 процессорах и эмуляторы (32-бит) |
 
 > ℹ️ *Данный репозиторий предназначен исключительно для публикации официальных релизных сборок (APK) и документации. Исходный код проекта закрыт.*
 
