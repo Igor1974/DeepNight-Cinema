@@ -2,12 +2,12 @@
   <img src="assets/logo.jpg" alt="DeepNight Cinema Logo" width="300" />
 </p>
 
-<h1 align="center">🎬 DEEPNIGHT CINEMA v2.0.3</h1>
+<h1 align="center">🎬 DEEPNIGHT CINEMA v2.0.4</h1>
 <p align="center"><b>Универсальный самодостаточный онлайн-кинотеатр для любых Android-устройств: телевизоров, ТВ-приставок, смартфонов и планшетов</b></p>
 
 <p align="center">
   <a href="https://github.com/Igor1974/DeepNight-Cinema"><img src="https://img.shields.io/badge/Devices-TV%20%E2%80%A2%20TV%20Box%20%E2%80%A2%20Phone%20%E2%80%A2%20Tablet-00E5FF?style=for-the-badge&logo=android" alt="All Android Devices" /></a>
-  <a href="https://github.com/Igor1974/DeepNight-Cinema/releases"><img src="https://img.shields.io/badge/Version-2.0.3-10B981?style=for-the-badge" alt="Version 2.0.3" /></a>
+  <a href="https://github.com/Igor1974/DeepNight-Cinema/releases"><img src="https://img.shields.io/badge/Version-2.0.4-10B981?style=for-the-badge" alt="Version 2.0.4" /></a>
   <a href="https://github.com/Igor1974/DeepNight-Cinema/releases"><img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-3B82F6?style=for-the-badge" alt="Android 8.0+" /></a>
   <a href="https://github.com/Igor1974/DeepNight-Cinema"><img src="https://img.shields.io/badge/Setup-Zero%20Config%20%E2%80%A2%20All--in--One-A855F7?style=for-the-badge" alt="Zero Setup" /></a>
   <a href="https://github.com/Igor1974/DeepNight-Cinema"><img src="https://img.shields.io/badge/License-5%20Days%20Free%20%E2%80%A2%20499%E2%82%BD%20%E2%80%A2%202%20Devices-FFD600?style=for-the-badge" alt="License" /></a>
@@ -24,7 +24,21 @@
 
 ---
 
-## 🆕 Что нового в v2.0.3
+## 🆕 Что нового в v2.0.4
+
+### 🎛 Запоминание выбранного фильтра каталога
+- Выбранные параметры фильтра (страна производства, например Россия или СССР, год выхода, жанр, минимальный рейтинг и сортировка) теперь автоматически сохраняются для каждого профиля (**Основной** и **Детский**) и восстанавливаются при следующем запуске приложения.
+- Фильтр больше не сбрасывается сам при переходе на Главную или в другие разделы - очистить его можно только кнопкой **«Сбросить»**.
+- На Главной, в Фильмах и Сериалах кнопка фильтра сразу показывает текущий выбор (например, `Фильтр: 🇷🇺 Россия · 2026`), а на вкладке фильтра в меню появляется индикатор активного отбора.
+
+### ⚡ Ускорение работы и экономия памяти
+- Ускорен запуск приложения и снижена нагрузка на оперативную память и процессор ТВ.
+- Расчёт живой подсветки Ambilight, отображение флажков стран, определение заставок и титров, а также обработка источников ускорены на системном уровне - интерфейс и плеер работают ещё плавнее на устройствах с 1.5-2 ГБ ОЗУ.
+- Повышена стабильность сохранения истории просмотра и отметок просмотренных серий.
+
+### 🏁 Ранее в v2.0.3
+- **Флажки стран выпуска под постерами** - цветные флажки стран производства (до 2 стран для совместных фильмов) на всех карточках, в Топ-10, поиске, фильтре, коллекции и верхнем баннере.
+- **Сохранение позиции при возврате** - кнопка **«Назад»** из карточки фильма возвращает точно на ту же карточку и в ту же позицию полки.
 
 ### ⏭ Точный пропуск заставок и титров
 - Появилась кнопка **"Пропустить заставку"** - в один клик переносит ровно к началу серии.
@@ -124,7 +138,7 @@
 | **Минимальная ОС** | Android 8.0+ (API 26) |
 | **Архитектуры (APK)** | Раздельные компактные сборки (`arm64-v8a`, `armeabi-v7a`, `x86_64`, `x86`) + `universal` |
 | **Package ID** | `com.deepnight.cinema` |
-| **Текущая версия** | `v2.0.3` |
+| **Текущая версия** | `v2.0.4` |
 
 ---
 
@@ -146,17 +160,17 @@
 
 ---
 
-## 📥 Скачать (v2.0.3)
+## 📥 Скачать (v2.0.4)
 
-Готовые подписанные сборки доступны в разделе **[Releases](https://github.com/Igor1974/DeepNight-Cinema/releases/tag/v2.0.3)**. Выберите компактную версию под свое устройство или универсальный файл:
+Готовые подписанные сборки доступны в разделе **[Releases](https://github.com/Igor1974/DeepNight-Cinema/releases/tag/v2.0.4)**. Выберите компактную версию под свое устройство или универсальный файл:
 
 | Файл | Размер | Для каких устройств |
 | :--- | :---: | :--- |
-| ⭐ **[DeepNight_Cinema_v2.0.3_arm64-v8a.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.3/DeepNight_Cinema_v2.0.3_arm64-v8a.apk)** | ~16 МБ | **Рекомендуется** - большинство современных телевизоров, ТВ-приставок, смартфонов и планшетов (64-бит) |
-| 📺 **[DeepNight_Cinema_v2.0.3_armeabi-v7a.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.3/DeepNight_Cinema_v2.0.3_armeabi-v7a.apk)** | ~15 МБ | Более старые и бюджетные телевизоры, ТВ-приставки и смартфоны (32-бит) |
-| 🌐 **[DeepNight_Cinema_v2.0.3_universal.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.3/DeepNight_Cinema_v2.0.3_universal.apk)** | ~52 МБ | Универсальная версия - подойдет к любому Android-устройству, если вы не уверены в выборе |
-| 💻 **[DeepNight_Cinema_v2.0.3_x86_64.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.3/DeepNight_Cinema_v2.0.3_x86_64.apk)** | ~17 МБ | Устройства на x86_64 процессорах, Android x86 и эмуляторы (64-бит) |
-| 💻 **[DeepNight_Cinema_v2.0.3_x86.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.3/DeepNight_Cinema_v2.0.3_x86.apk)** | ~17 МБ | Устройства на x86 процессорах и эмуляторы (32-бит) |
+| ⭐ **[DeepNight_Cinema_v2.0.4_arm64-v8a.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.4/DeepNight_Cinema_v2.0.4_arm64-v8a.apk)** | ~19 МБ | **Рекомендуется** - большинство современных телевизоров, ТВ-приставок, смартфонов и планшетов (64-бит) |
+| 📺 **[DeepNight_Cinema_v2.0.4_armeabi-v7a.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.4/DeepNight_Cinema_v2.0.4_armeabi-v7a.apk)** | ~18 МБ | Более старые и бюджетные телевизоры, ТВ-приставки и смартфоны (32-бит) |
+| 🌐 **[DeepNight_Cinema_v2.0.4_universal.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.4/DeepNight_Cinema_v2.0.4_universal.apk)** | ~55 МБ | Универсальная версия - подойдет к любому Android-устройству, если вы не уверены в выборе |
+| 💻 **[DeepNight_Cinema_v2.0.4_x86_64.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.4/DeepNight_Cinema_v2.0.4_x86_64.apk)** | ~20 МБ | Устройства на x86_64 процессорах, Android x86 и эмуляторы (64-бит) |
+| 💻 **[DeepNight_Cinema_v2.0.4_x86.apk](https://github.com/Igor1974/DeepNight-Cinema/releases/download/v2.0.4/DeepNight_Cinema_v2.0.4_x86.apk)** | ~20 МБ | Устройства на x86 процессорах и эмуляторы (32-бит) |
 
 > ℹ️ *Данный репозиторий предназначен исключительно для публикации официальных релизных сборок (APK) и документации. Исходный код проекта закрыт.*
 
